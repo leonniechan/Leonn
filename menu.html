@@ -1,0 +1,32 @@
+<html>
+<head>
+  <title>Supermarket Register</title>
+  <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+  <div class="register">
+    <h2>🛒 Cashier Register</h2>
+
+
+    <div class="menu">
+      <button onclick="addItem('Apple', 5000)">Apple - Rp5.000</button>
+      <button onclick="addItem('Milk', 12000)">Milk - Rp12.000</button>
+      <button onclick="addItem('Bread', 8000)">Bread - Rp8.000</button>
+    
+    </div>
+
+    <div class="receipt">
+      <h3>Receipt</h3>
+      <ul id="item-list"></ul>
+      <p><strong>Total: Rp<span id="total">0</span></strong></p>
+    </div>
+
+ 
+    <button onclick="clearAll()">🗑 Clear</button>
+    <button onclick="checkout()">✅ Checkout</button>
+  </div>
+
+</body>
+</html>

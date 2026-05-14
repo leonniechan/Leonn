@@ -1,0 +1,41 @@
+<html>
+<head>
+  <title>Supermarket Register</title>
+  <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+  <div class="register">
+    <h2>🛒 Cashier Register</h2>
+
+  
+    <div class="input-section">
+      <input type="text" id="item-name" placeholder="Item name (e.g. Sardines)">
+      <input type="number" id="item-price" placeholder="Price (e.g. Rp 5000)">
+      <button onclick="addItem()">+ Add Item</button>
+    </div>
+
+
+    <div class="receipt">
+      <h3>🧾 Receipt</h3>
+      <table id="item-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Item</th>
+            <th>Price</th>
+          </tr>
+        </thead>
+        <tbody id="item-list"></tbody>
+      </table>
+      <p class="total">Total: Rp <span id="total">0</span></p>
+    </div>
+
+    <!-- Action Buttons -->
+    <div class="actions">
+      <button class="clear-btn" onclick="clearAll()">🗑 Clear</button>
+      <button class="checkout-btn" onclick="checkout()">✅ Checkout</button>
+	    <button onclick="history.back()">Cancel</button>
+    </div>
+  </div>
